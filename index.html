@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TopDogs – Nigeria's Premier Dog Store</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- CURSOR -->
+    <div id="cur"></div>
+
+    <!-- TOAST -->
+    <div id="toast"></div>
+
+    <!-- NAV -->
+    <nav>
+      <a href="index.html" class="logo">Top<span>Dogs</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="breeding.html">Breeding</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta">Get a Dog 🐶</a>
+      <button class="hamburger" id="menuBtn">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mob-menu" id="mobMenu">
+      <button class="mob-close" id="mobClose">✕</button>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="breeding.html">Breeding</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-dots"></div>
+
+      <div class="hero-text">
+        <div class="hero-badge">🇳🇬 Nigeria's #1 Premium Dog Store</div>
+        <h1>Find Your<br />Perfect <em>Naija</em><br />Companion</h1>
+        <p class="hero-sub">
+          Top-quality dogs, certified breeders & premium accessories — delivered
+          across all 36 states from Kwara.
+        </p>
+        <div class="hero-btns">
+          <a href="shop.html" class="btn-primary">Shop Dogs 🐕</a>
+          <a href="breeding.html" class="btn-outline">Breeding Services</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <h3>500+</h3>
+            <p>Dogs Sold</p>
+          </div>
+          <div class="stat">
+            <h3>12</h3>
+            <p>Breeds</p>
+          </div>
+          <div class="stat">
+            <h3>36</h3>
+            <p>States</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- SWIPEABLE CARD CAROUSEL -->
+      <div class="hero-carousel">
+        <div class="carousel-viewport">
+          <div class="carousel-track" id="heroTrack"></div>
+        </div>
+        <div class="carousel-controls">
+          <button class="c-btn" id="cPrev">←</button>
+          <div class="c-dots" id="cDots"></div>
+          <button class="c-btn" id="cNext">→</button>
+        </div>
+        <span class="c-counter" id="cCounter">1 / 9</span>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrap">
+      <div class="marquee-track" id="marquee"></div>
+    </div>
+
+    <!-- WHY TopNAIJA -->
+    <section class="why-strip">
+      <div class="section-label">Why TopDogs</div>
+      <h2>Built Different, Right<br />Here in Naija</h2>
+      <div class="why-grid" id="whyGrid"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="f-logo">Top<span>Dogs</span></div>
+      <div class="f-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="breeding.html">Breeding</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p>© 2025 TopDogs – Nigeria's Premier Dog Store. Kwara, Nigeria 🇳🇬</p>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
